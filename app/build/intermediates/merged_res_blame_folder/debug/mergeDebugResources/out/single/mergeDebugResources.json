@@ -1,0 +1,430 @@
+[
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_plane.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_plane.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_activity_add_itinerary.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_add_itinerary.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_money.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_money.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_status_completed.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_status_completed.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_splash_logo.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_splash_logo.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_search.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_status_ongoing.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_status_ongoing.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_map_nav.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_map_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_avatar_circle.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_avatar_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_edit_image_btn.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_edit_image_btn.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "com.mad.travelapp-debug-36:/layout_section_trip_detail_transport.xml.flat",
+        "source": "com.mad.travelapp-main-38:/layout/section_trip_detail_transport.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_image_placeholder.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_image_placeholder.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_camera.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_camera_badge.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_camera_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_edit_pencil.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_edit_pencil.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_activity_add_review.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_add_review.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_expense_cat_selected.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_expense_cat_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_app_icon.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_app_icon.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\mipmap-anydpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_globe.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_globe.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_lock.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_lock.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_person_nav.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_person_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_expense_category.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_expense_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_nav_trips.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_nav_trips.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_bus.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_bus.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_image_picker.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_image_picker.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_chevron_right.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_chevron_right.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_chip_unselected.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_chip_unselected.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_activity_add_trip.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_add_trip.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_star.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_star.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_activity_add_transport.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_add_transport.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_location.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_location.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_nav_profile.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_nav_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_info.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_info.xml"
+    },
+    {
+        "merged": "com.mad.travelapp-debug-36:/layout_section_trip_detail_expenses.xml.flat",
+        "source": "com.mad.travelapp-main-38:/layout/section_trip_detail_expenses.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_avatar.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_avatar.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\mipmap-anydpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_transport_chip_selected.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_transport_chip_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_transport_chip.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_transport_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_teal_pill.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_teal_pill.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_splash_glow.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_splash_glow.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bottom_nav_selector.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bottom_nav_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_home_nav.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_home_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_train.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_train.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_teal_gradient.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_teal_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\animator_card_hover.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\animator\\card_hover.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\color_bottom_nav_selector.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\color\\bottom_nav_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_item_hotel.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\item_hotel.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_add_circle.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_add_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_car.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_car.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_status_label_white.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_status_label_white.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\color_bnv_color.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\color\\bnv_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_section_trip_detail_transport.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\section_trip_detail_transport.xml"
+    },
+    {
+        "merged": "com.mad.travelapp-debug-36:/layout_activity_trip_detail.xml.flat",
+        "source": "com.mad.travelapp-main-38:/layout/activity_trip_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_fragment_trips.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\fragment_trips.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_section_trip_detail_hotels.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\section_trip_detail_hotels.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_activity_trip_detail.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_trip_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_glass_header.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_glass_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_brand_gradient.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_brand_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_bottom_sheet.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_bottom_sheet.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_section_trip_detail_expenses.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\section_trip_detail_expenses.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_layout_add_options.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\layout_add_options.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_chip_selected.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_chip_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_item_trip.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\item_trip.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_moon.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_moon.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_section_header.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_section_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_bell.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_bell.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_activity_add_expense.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_add_expense.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_status_upcoming.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_status_upcoming.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_section_trip_detail_plan.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\section_trip_detail_plan.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_activity_add_hotel.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_add_hotel.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_bottom_nav.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_bottom_nav.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_bg_splash_icon.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\bg_splash_icon.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_logout.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_logout.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_search.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_food.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_food.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\menu_menu_trip_detail.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\menu\\menu_trip_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_shopping.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_shopping.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_calendar.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_nav_home.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_nav_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\drawable_ic_hotel.xml.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\drawable\\ic_hotel.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-debug-36:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.mad.travelapp-debug-36:/layout_section_trip_detail_hotels.xml.flat",
+        "source": "com.mad.travelapp-main-38:/layout/section_trip_detail_hotels.xml"
+    },
+    {
+        "merged": "com.mad.travelapp-debug-36:/layout_section_trip_detail_plan.xml.flat",
+        "source": "com.mad.travelapp-main-38:/layout/section_trip_detail_plan.xml"
+    }
+]

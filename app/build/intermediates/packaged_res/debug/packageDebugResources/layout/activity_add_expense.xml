@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_screen" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingHorizontal="20dp" android:paddingBottom="40dp">
+
+        <!-- Hidden spinner (required by Java code for ViewModel) -->
+        <Spinner android:id="@+id/spinnerCategory"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:visibility="gone"/>
+
+        <!-- Header -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginTop="16dp" android:layout_marginBottom="20dp">
+            <TextView android:id="@+id/btnBack" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="‹" android:textSize="28sp"
+                android:textColor="@color/brand_primary" android:clickable="true"
+                android:focusable="true" android:paddingEnd="12dp"/>
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Add Expense" android:textSize="22sp"
+                    android:textColor="@color/text_primary" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Track your spending" android:textSize="13sp"
+                    android:textColor="@color/brand_primary"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Amount hero card -->
+        <androidx.cardview.widget.CardView android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginBottom="20dp"
+            app:cardBackgroundColor="@android:color/transparent"
+            app:cardCornerRadius="16dp" app:cardElevation="0dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/bg_glass_header"
+                android:orientation="vertical" android:padding="20dp" android:gravity="center">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editAmount"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:inputType="numberDecimal" android:textColor="@color/white"
+                    android:textSize="40sp" android:textStyle="bold"
+                    android:hint="0.00" android:textColorHint="#88FFFFFF"
+                    android:gravity="center" android:background="@android:color/transparent"
+                    android:minWidth="120dp"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="USD · Today" android:textSize="13sp"
+                    android:textColor="@color/white" android:layout_marginTop="4dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="CATEGORY" android:textSize="10sp" android:textColor="@color/brand_primary"
+            android:letterSpacing="0.15" android:layout_marginBottom="12dp"/>
+
+        <!-- Category chips as LinearLayout (Java casts getChildAt as TextView) -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="20dp">
+
+            <LinearLayout android:id="@+id/catFood"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="64dp"
+                android:orientation="vertical" android:gravity="center"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_expense_cat_selected"
+                android:clickable="true" android:focusable="true">
+                <ImageView
+                android:layout_width="22dp" android:layout_height="22dp"
+                android:src="@drawable/ic_food"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Food" android:textSize="11sp"
+                    android:textColor="@color/brand_primary" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/catHotel"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="64dp"
+                android:orientation="vertical" android:gravity="center"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_expense_category"
+                android:clickable="true" android:focusable="true">
+                <ImageView
+                android:layout_width="22dp" android:layout_height="22dp"
+                android:src="@drawable/ic_hotel"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Hotel" android:textSize="11sp"
+                    android:textColor="@color/brand_primary" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/catTransport"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="64dp"
+                android:orientation="vertical" android:gravity="center"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_expense_category"
+                android:clickable="true" android:focusable="true">
+                <ImageView
+                android:layout_width="22dp" android:layout_height="22dp"
+                android:src="@drawable/ic_plane"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Travel" android:textSize="11sp"
+                    android:textColor="@color/brand_primary" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/catShopping"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="64dp"
+                android:orientation="vertical" android:gravity="center"
+                android:background="@drawable/bg_expense_category"
+                android:clickable="true" android:focusable="true">
+                <ImageView
+                android:layout_width="22dp" android:layout_height="22dp"
+                android:src="@drawable/ic_shopping"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Shop" android:textSize="11sp"
+                    android:textColor="@color/brand_primary" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="DETAILS" android:textSize="10sp" android:textColor="@color/brand_primary"
+            android:letterSpacing="0.15" android:layout_marginBottom="12dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TealInputLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Description"
+            android:layout_marginBottom="28dp" 
+            >
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editDescription" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                android:minLines="3" android:gravity="top"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="Save Expense"
+            android:textSize="15sp" android:textStyle="bold" style="@style/TealButton"/>
+    </LinearLayout>
+</ScrollView>

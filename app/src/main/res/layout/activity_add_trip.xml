@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_screen" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingHorizontal="20dp" android:paddingBottom="40dp">
+
+        <!-- Hidden spinner (Java uses spinnerStatus.getSelectedItem()) -->
+        <Spinner android:id="@+id/spinnerStatus"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:visibility="gone"/>
+
+        <!-- Header -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginTop="16dp" android:layout_marginBottom="20dp">
+            <TextView android:id="@+id/btnBack" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="‹" android:textSize="28sp"
+                android:textColor="@color/brand_primary" android:clickable="true"
+                android:focusable="true" android:paddingEnd="12dp"/>
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:id="@+id/tvScreenTitle"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="New Trip" android:textSize="22sp"
+                    android:textColor="@color/text_primary" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Plan your next adventure" android:textSize="13sp"
+                    android:textColor="@color/brand_primary"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Image picker -->
+        <FrameLayout android:id="@+id/imagePickerContainer"
+            android:layout_width="match_parent" android:layout_height="140dp"
+            android:background="@drawable/bg_glass_header"
+            android:layout_marginBottom="20dp"
+            android:clickable="true" android:focusable="true">
+            <ImageView android:id="@+id/imgSelected"
+                android:layout_width="match_parent" android:layout_height="match_parent"
+                android:scaleType="centerCrop" android:visibility="gone"/>
+            <LinearLayout android:id="@+id/placeholderLayout"
+                android:layout_width="match_parent" android:layout_height="match_parent"
+                android:orientation="vertical" android:gravity="center">
+                <ImageView
+                    android:layout_width="30dp" android:layout_height="30dp"
+                    android:src="@drawable/ic_image_placeholder"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Tap to add cover image" android:textSize="12sp"
+                    android:textColor="#E0E7FF" android:layout_marginTop="4dp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/editImageBtn"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_gravity="top|end" android:layout_margin="8dp"
+                android:orientation="horizontal"
+                android:visibility="gone">
+                <ImageView
+                    android:layout_width="18dp" android:layout_height="18dp"
+                    android:src="@drawable/ic_edit_pencil"/>
+            </LinearLayout>
+        </FrameLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="BASICS" android:textSize="10sp" android:textColor="@color/brand_primary"
+            android:letterSpacing="0.15" android:layout_marginBottom="12dp"
+            android:textStyle="bold"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TealInputLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Trip name"
+            android:layout_marginBottom="14dp" 
+            >
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editTripName" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textColor="@color/text_primary"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TealInputLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Destination"
+            android:layout_marginBottom="14dp" 
+            >
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editDestination" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textColor="@color/text_primary"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TealInputLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Description (optional)"
+            android:layout_marginBottom="20dp" 
+            >
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editDescription" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                android:minLines="2" android:gravity="top"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="DATES" android:textSize="10sp" android:textColor="@color/brand_primary"
+            android:letterSpacing="0.15" android:layout_marginBottom="12dp"
+            android:textStyle="bold"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="20dp">
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/TealInputLayout" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:hint="Start date"
+                android:layout_marginEnd="8dp" 
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editStartDate" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                    android:focusable="false" android:clickable="true"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/TealInputLayout" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:hint="End date"
+                 >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editEndDate" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                    android:focusable="false" android:clickable="true"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <!-- STATUS chips -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="STATUS" android:textSize="10sp" android:textColor="@color/brand_primary"
+            android:letterSpacing="0.15" android:layout_marginBottom="12dp"
+            android:textStyle="bold"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="28dp">
+            <TextView android:id="@+id/statusPlanned"
+                android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="36dp" android:text="Planned"
+                android:textSize="13sp" android:textColor="@color/white"
+                android:background="@drawable/bg_chip_selected" android:gravity="center"
+                android:layout_marginEnd="8dp"
+                android:clickable="true" android:focusable="true"/>
+            <TextView android:id="@+id/statusOngoing"
+                android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="36dp" android:text="Ongoing"
+                android:textSize="13sp" android:textColor="@color/brand_primary"
+                android:background="@drawable/bg_chip_unselected" android:gravity="center"
+                android:layout_marginEnd="8dp"
+                android:clickable="true" android:focusable="true"/>
+            <TextView android:id="@+id/statusCompleted"
+                android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="36dp" android:text="Completed"
+                android:textSize="13sp" android:textColor="@color/brand_primary"
+                android:background="@drawable/bg_chip_unselected" android:gravity="center"
+                android:clickable="true" android:focusable="true"/>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="Save Trip"
+            android:textSize="15sp" android:textStyle="bold" style="@style/TealButton"/>
+    </LinearLayout>
+</ScrollView>

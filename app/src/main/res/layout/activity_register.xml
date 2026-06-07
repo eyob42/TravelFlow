@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_screen" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="28dp">
+
+        <View android:layout_width="40dp" android:layout_height="4dp"
+            android:background="@color/brand_primary"
+            android:layout_marginTop="20dp" android:layout_marginBottom="36dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Create account" android:textSize="30sp"
+            android:textColor="@color/text_primary" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Start planning your next adventure today."
+            android:textSize="14sp" android:textColor="@color/text_secondary"
+            android:layout_marginTop="6dp" android:layout_marginBottom="32dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TealInputLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Full name"
+            android:layout_marginBottom="14dp" 
+            >
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editName" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="textPersonName"
+                android:textColor="@color/text_primary"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TealInputLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Email"
+            android:layout_marginBottom="14dp" 
+            >
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editEmail" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="textEmailAddress"
+                android:textColor="@color/text_primary"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TealInputLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Password"
+            android:layout_marginBottom="14dp" app:passwordToggleEnabled="true"
+            app:passwordToggleTint="@color/text_secondary"
+             >
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editPassword" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="textPassword"
+                android:textColor="@color/text_primary"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TealInputLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Confirm password"
+            android:layout_marginBottom="28dp" app:passwordToggleEnabled="true"
+            app:passwordToggleTint="@color/text_secondary"
+             >
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editConfirmPassword" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="textPassword"
+                android:textColor="@color/text_primary"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnRegister" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="Create Account →"
+            android:textSize="15sp" android:textStyle="bold" style="@style/TealButton"/>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="@color/divider" android:layout_marginVertical="24dp"/>
+
+        <TextView android:id="@+id/tvLogin" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Already have an account?  Sign in"
+            android:textColor="@color/text_secondary" android:textSize="14sp"
+            android:layout_gravity="center" android:clickable="true" android:focusable="true"/>
+    </LinearLayout>
+</ScrollView>

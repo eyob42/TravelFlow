@@ -1,0 +1,251 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.mad.travelapp"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+11-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:4:5-79
+11-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:4:22-76
+12    <uses-permission android:name="android.permission.CAMERA" />
+12-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:5:5-65
+12-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:5:22-62
+13    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+13-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:6:5-76
+13-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:6:22-73
+14    <uses-permission
+14-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:7:5-8:38
+15        android:name="android.permission.READ_EXTERNAL_STORAGE"
+15-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:7:22-77
+16        android:maxSdkVersion="32" />
+16-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:8:9-35
+17    <uses-permission
+17-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:9:5-10:38
+18        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+18-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:9:22-78
+19        android:maxSdkVersion="29" />
+19-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:10:9-35
+20
+21    <permission
+21-->[androidx.core:core:1.9.0] C:\Users\hp\.gradle\caches\transforms-3\c919e84cf21a5073ea88f45ff1a29b85\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+22        android:name="com.mad.travelapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.9.0] C:\Users\hp\.gradle\caches\transforms-3\c919e84cf21a5073ea88f45ff1a29b85\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.9.0] C:\Users\hp\.gradle\caches\transforms-3\c919e84cf21a5073ea88f45ff1a29b85\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.mad.travelapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.9.0] C:\Users\hp\.gradle\caches\transforms-3\c919e84cf21a5073ea88f45ff1a29b85\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.9.0] C:\Users\hp\.gradle\caches\transforms-3\c919e84cf21a5073ea88f45ff1a29b85\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:12:5-56:19
+28        android:name="com.mad.travelapp.TravelApplication"
+28-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:13:9-42
+29        android:allowBackup="true"
+29-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:14:9-35
+30        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+30-->[androidx.core:core:1.9.0] C:\Users\hp\.gradle\caches\transforms-3\c919e84cf21a5073ea88f45ff1a29b85\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+31        android:debuggable="true"
+32        android:extractNativeLibs="false"
+33        android:icon="@mipmap/ic_launcher"
+33-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:15:9-43
+34        android:label="@string/app_name"
+34-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:16:9-41
+35        android:roundIcon="@mipmap/ic_launcher_round"
+35-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:17:9-54
+36        android:supportsRtl="true"
+36-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:18:9-35
+37        android:theme="@style/Theme.TravelApp" >
+37-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:19:9-47
+38        <activity
+38-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:21:9-27:20
+39            android:name="com.mad.travelapp.activities.SplashActivity"
+39-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:21:19-60
+40            android:exported="true"
+40-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:21:61-84
+41            android:theme="@style/Theme.TravelApp.Splash" >
+41-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:22:13-58
+42            <intent-filter>
+42-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:23:13-26:29
+43                <action android:name="android.intent.action.MAIN" />
+43-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:24:17-68
+43-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:24:25-66
+44
+45                <category android:name="android.intent.category.LAUNCHER" />
+45-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:25:17-76
+45-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:25:27-74
+46            </intent-filter>
+47        </activity>
+48        <activity
+48-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:29:9-89
+49            android:name="com.mad.travelapp.activities.LoginActivity"
+49-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:29:19-59
+50            android:exported="false" />
+50-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:29:63-87
+51        <activity
+51-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:30:9-89
+52            android:name="com.mad.travelapp.activities.RegisterActivity"
+52-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:30:19-62
+53            android:exported="false" />
+53-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:30:63-87
+54        <activity
+54-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:31:9-89
+55            android:name="com.mad.travelapp.activities.MainActivity"
+55-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:31:19-58
+56            android:exported="false" />
+56-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:31:63-87
+57        <activity
+57-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:32:9-89
+58            android:name="com.mad.travelapp.activities.AddTripActivity"
+58-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:32:19-61
+59            android:exported="false" />
+59-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:32:63-87
+60        <activity
+60-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:33:9-91
+61            android:name="com.mad.travelapp.activities.TripDetailActivity"
+61-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:33:19-64
+62            android:exported="false" />
+62-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:33:65-89
+63        <activity
+63-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:34:9-92
+64            android:name="com.mad.travelapp.activities.AddHotelActivity"
+64-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:34:19-62
+65            android:exported="false" />
+65-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:34:66-90
+66        <activity
+66-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:35:9-93
+67            android:name="com.mad.travelapp.activities.AddTransportActivity"
+67-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:35:19-66
+68            android:exported="false" />
+68-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:35:67-91
+69        <activity
+69-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:36:9-93
+70            android:name="com.mad.travelapp.activities.AddExpenseActivity"
+70-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:36:19-64
+71            android:exported="false" />
+71-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:36:67-91
+72        <activity
+72-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:37:9-93
+73            android:name="com.mad.travelapp.activities.AddItineraryActivity"
+73-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:37:19-66
+74            android:exported="false" />
+74-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:37:67-91
+75        <activity
+75-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:38:9-93
+76            android:name="com.mad.travelapp.activities.AddReviewActivity"
+76-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:38:19-63
+77            android:exported="false" />
+77-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:38:67-91
+78
+79        <receiver
+79-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:40:9-44:20
+80            android:name="com.mad.travelapp.NetworkChangeReceiver"
+80-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:40:19-56
+81            android:exported="false" >
+81-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:40:57-81
+82            <intent-filter>
+82-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:41:13-43:29
+83                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+83-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:42:17-78
+83-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:42:25-76
+84            </intent-filter>
+85        </receiver>
+86
+87        <provider
+88            android:name="androidx.core.content.FileProvider"
+88-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:47:13-62
+89            android:authorities="com.mad.travelapp.fileprovider"
+89-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:48:13-64
+90            android:exported="false"
+90-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:49:13-37
+91            android:grantUriPermissions="true" >
+91-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:50:13-47
+92            <meta-data
+92-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:51:13-53:54
+93                android:name="android.support.FILE_PROVIDER_PATHS"
+93-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:52:17-67
+94                android:resource="@xml/file_paths" />
+94-->C:\Users\hp\Downloads\TravelApp_v8_Fixed\TravelApp_Complete\app\src\main\AndroidManifest.xml:53:17-51
+95        </provider>
+96
+97        <service
+97-->[androidx.room:room-runtime:2.5.2] C:\Users\hp\.gradle\caches\transforms-3\c0b32336139f0fe7d109560bb3dad89d\transformed\room-runtime-2.5.2\AndroidManifest.xml:24:9-28:63
+98            android:name="androidx.room.MultiInstanceInvalidationService"
+98-->[androidx.room:room-runtime:2.5.2] C:\Users\hp\.gradle\caches\transforms-3\c0b32336139f0fe7d109560bb3dad89d\transformed\room-runtime-2.5.2\AndroidManifest.xml:25:13-74
+99            android:directBootAware="true"
+99-->[androidx.room:room-runtime:2.5.2] C:\Users\hp\.gradle\caches\transforms-3\c0b32336139f0fe7d109560bb3dad89d\transformed\room-runtime-2.5.2\AndroidManifest.xml:26:13-43
+100            android:exported="false" />
+100-->[androidx.room:room-runtime:2.5.2] C:\Users\hp\.gradle\caches\transforms-3\c0b32336139f0fe7d109560bb3dad89d\transformed\room-runtime-2.5.2\AndroidManifest.xml:27:13-37
+101
+102        <provider
+102-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hp\.gradle\caches\transforms-3\e60bf0ab8a1217670124be7e52d524ab\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+103            android:name="androidx.startup.InitializationProvider"
+103-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hp\.gradle\caches\transforms-3\e60bf0ab8a1217670124be7e52d524ab\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+104            android:authorities="com.mad.travelapp.androidx-startup"
+104-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hp\.gradle\caches\transforms-3\e60bf0ab8a1217670124be7e52d524ab\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+105            android:exported="false" >
+105-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hp\.gradle\caches\transforms-3\e60bf0ab8a1217670124be7e52d524ab\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+106            <meta-data
+106-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hp\.gradle\caches\transforms-3\e60bf0ab8a1217670124be7e52d524ab\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+107                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+107-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hp\.gradle\caches\transforms-3\e60bf0ab8a1217670124be7e52d524ab\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+108                android:value="androidx.startup" />
+108-->[androidx.emoji2:emoji2:1.2.0] C:\Users\hp\.gradle\caches\transforms-3\e60bf0ab8a1217670124be7e52d524ab\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+109            <meta-data
+109-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\hp\.gradle\caches\transforms-3\595def55255c8522230419fb41ac5469\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+110                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+110-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\hp\.gradle\caches\transforms-3\595def55255c8522230419fb41ac5469\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+111                android:value="androidx.startup" />
+111-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\hp\.gradle\caches\transforms-3\595def55255c8522230419fb41ac5469\transformed\jetified-lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+112            <meta-data
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+113                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+114                android:value="androidx.startup" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+115        </provider>
+116
+117        <receiver
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+118            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+119            android:directBootAware="false"
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+120            android:enabled="true"
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+121            android:exported="true"
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+122            android:permission="android.permission.DUMP" >
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+123            <intent-filter>
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+124                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+125            </intent-filter>
+126            <intent-filter>
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+127                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+127-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+127-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+128            </intent-filter>
+129            <intent-filter>
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+130                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+130-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+130-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+131            </intent-filter>
+132            <intent-filter>
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+133                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+133-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+133-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\transforms-3\379bd6c3d59dbfb0dcbbc7f06e449ddf\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+134            </intent-filter>
+135        </receiver>
+136    </application>
+137
+138</manifest>

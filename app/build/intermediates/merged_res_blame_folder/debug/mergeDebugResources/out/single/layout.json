@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\item_trip.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\item_trip.xml"
+    },
+    {
+        "merged": "com.mad.travelapp-mergeDebugResources-35:/layout/activity_trip_detail.xml",
+        "source": "com.mad.travelapp-main-38:/layout/activity_trip_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\activity_add_review.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_add_review.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\activity_add_trip.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_add_trip.xml"
+    },
+    {
+        "merged": "com.mad.travelapp-mergeDebugResources-35:/layout/section_trip_detail_expenses.xml",
+        "source": "com.mad.travelapp-main-38:/layout/section_trip_detail_expenses.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\section_trip_detail_plan.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\section_trip_detail_plan.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\activity_trip_detail.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_trip_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\layout_add_options.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\layout_add_options.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\activity_add_itinerary.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_add_itinerary.xml"
+    },
+    {
+        "merged": "com.mad.travelapp-mergeDebugResources-35:/layout/section_trip_detail_transport.xml",
+        "source": "com.mad.travelapp-main-38:/layout/section_trip_detail_transport.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\item_hotel.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\item_hotel.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\activity_add_expense.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_add_expense.xml"
+    },
+    {
+        "merged": "com.mad.travelapp-mergeDebugResources-35:/layout/section_trip_detail_plan.xml",
+        "source": "com.mad.travelapp-main-38:/layout/section_trip_detail_plan.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\section_trip_detail_transport.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\section_trip_detail_transport.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\section_trip_detail_expenses.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\section_trip_detail_expenses.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\fragment_trips.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\fragment_trips.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\section_trip_detail_hotels.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\section_trip_detail_hotels.xml"
+    },
+    {
+        "merged": "com.mad.travelapp-mergeDebugResources-35:/layout/section_trip_detail_hotels.xml",
+        "source": "com.mad.travelapp-main-38:/layout/section_trip_detail_hotels.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\activity_add_hotel.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_add_hotel.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-mergeDebugResources-35:\\layout\\activity_add_transport.xml",
+        "source": "C:\\Users\\hp\\.gradle\\daemon\\8.4\\com.mad.travelapp-main-38:\\layout\\activity_add_transport.xml"
+    }
+]

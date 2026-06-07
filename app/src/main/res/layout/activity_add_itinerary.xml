@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_screen" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingHorizontal="20dp" android:paddingBottom="40dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginTop="16dp" android:layout_marginBottom="20dp">
+            <TextView android:id="@+id/btnBack" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="‹" android:textSize="28sp"
+                android:textColor="@color/brand_primary" android:clickable="true"
+                android:focusable="true" android:paddingEnd="12dp"/>
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Add to Itinerary" android:textSize="22sp"
+                    android:textColor="@color/text_primary" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Plan your day" android:textSize="13sp"
+                    android:textColor="@color/brand_primary"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="14dp">
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/TealInputLayout" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:hint="Day #"
+                android:layout_marginEnd="8dp" 
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editDay" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:inputType="number"
+                    android:textColor="@color/text_primary"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/TealInputLayout" android:layout_width="0dp" android:layout_weight="2"
+                android:layout_height="wrap_content" android:hint="Time"
+                 >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editTime" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                    android:focusable="false" android:clickable="true"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TealInputLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Activity title"
+            android:layout_marginBottom="14dp" 
+            >
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editTitle" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textColor="@color/text_primary"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TealInputLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Notes (optional)"
+            android:layout_marginBottom="28dp" 
+            >
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editNotes" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                android:minLines="3" android:gravity="top"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="Save Activity"
+            android:textSize="15sp" android:textStyle="bold" style="@style/TealButton"/>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_screen" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:paddingHorizontal="20dp" android:paddingBottom="40dp">
+
+        <!-- Hidden spinner for Java ViewModel compat -->
+        <Spinner android:id="@+id/spinnerType"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:visibility="gone"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginTop="16dp" android:layout_marginBottom="20dp">
+            <TextView android:id="@+id/btnBack" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:text="‹" android:textSize="28sp"
+                android:textColor="@color/brand_primary" android:clickable="true"
+                android:focusable="true" android:paddingEnd="12dp"/>
+            <LinearLayout android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Add Transport" android:textSize="22sp"
+                    android:textColor="@color/text_primary" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Travel details" android:textSize="13sp"
+                    android:textColor="@color/brand_primary"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="TYPE" android:textSize="10sp" android:textColor="@color/brand_primary"
+            android:letterSpacing="0.15" android:layout_marginBottom="12dp"/>
+
+        <!-- Transport chips as LinearLayout (Java casts children as TextView) -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="20dp">
+
+            <LinearLayout android:id="@+id/chipPlane"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="64dp"
+                android:orientation="vertical" android:gravity="center"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_transport_chip_selected"
+                android:clickable="true" android:focusable="true">
+                <ImageView
+                android:layout_width="22dp" android:layout_height="22dp"
+                android:src="@drawable/ic_plane"
+                app:tint="@color/white"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Flight" android:textSize="11sp"
+                    android:textColor="@color/white" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/chipBus"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="64dp"
+                android:orientation="vertical" android:gravity="center"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_transport_chip"
+                android:clickable="true" android:focusable="true">
+                <ImageView
+                android:layout_width="22dp" android:layout_height="22dp"
+                android:src="@drawable/ic_bus"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Bus" android:textSize="11sp"
+                    android:textColor="@color/brand_primary" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/chipTrain"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="64dp"
+                android:orientation="vertical" android:gravity="center"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_transport_chip"
+                android:clickable="true" android:focusable="true">
+                <ImageView
+                android:layout_width="22dp" android:layout_height="22dp"
+                android:src="@drawable/ic_train"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Train" android:textSize="11sp"
+                    android:textColor="@color/brand_primary" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/chipCar"
+                android:layout_width="0dp" android:layout_weight="1" android:layout_height="64dp"
+                android:orientation="vertical" android:gravity="center"
+                android:background="@drawable/bg_transport_chip"
+                android:clickable="true" android:focusable="true">
+                <ImageView
+                android:layout_width="22dp" android:layout_height="22dp"
+                android:src="@drawable/ic_car"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Car" android:textSize="11sp"
+                    android:textColor="@color/brand_primary" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="ROUTE" android:textSize="10sp" android:textColor="@color/brand_primary"
+            android:letterSpacing="0.15" android:layout_marginBottom="12dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:layout_marginBottom="14dp">
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/TealInputLayout" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:hint="From"
+                android:layout_marginEnd="8dp" 
+                >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editFrom" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:textColor="@color/text_primary"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout
+                style="@style/TealInputLayout" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="wrap_content" android:hint="To"
+                 >
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/editTo" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:textColor="@color/text_primary"/>
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TealInputLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Departure date &amp; time"
+            android:layout_marginBottom="14dp" 
+            >
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editDeparture" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textColor="@color/text_primary"
+                android:focusable="false" android:clickable="true"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TealInputLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Cost"
+            android:layout_marginBottom="28dp" 
+            >
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editCost" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="numberDecimal"
+                android:textColor="@color/text_primary"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="Save Transport"
+            android:textSize="15sp" android:textStyle="bold" style="@style/TealButton"/>
+    </LinearLayout>
+</ScrollView>

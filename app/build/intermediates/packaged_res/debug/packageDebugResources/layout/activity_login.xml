@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_screen" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="28dp">
+
+        <View android:layout_width="40dp" android:layout_height="4dp"
+            android:background="@drawable/bg_glass_header"
+            android:layout_marginTop="20dp" android:layout_marginBottom="40dp"
+            app:tint="@color/brand_primary"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Welcome back" android:textSize="30sp"
+            android:textColor="@color/text_primary" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Sign in to continue planning your next escape."
+            android:textSize="14sp" android:textColor="@color/text_secondary"
+            android:layout_marginTop="6dp" android:layout_marginBottom="36dp"/>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TealInputLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Email"
+            android:layout_marginBottom="16dp" 
+            >
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editEmail" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="textEmailAddress"
+                android:textColor="@color/text_primary"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            style="@style/TealInputLayout" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:hint="Password"
+            android:layout_marginBottom="12dp" app:passwordToggleEnabled="true"
+            app:passwordToggleTint="@color/text_secondary"
+             >
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/editPassword" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="textPassword"
+                android:textColor="@color/text_primary"/>
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Remember me + Forgot password row -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginBottom="28dp">
+            <CheckBox android:id="@+id/checkRememberMe"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Remember me" android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:buttonTint="@color/brand_primary"/>
+            <View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+            <TextView android:id="@+id/tvForgotPassword"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Forgot password?" android:textSize="13sp"
+                android:textColor="@color/brand_primary"
+                android:clickable="true" android:focusable="true"/>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnLogin" android:layout_width="match_parent"
+            android:layout_height="54dp" android:text="Sign In →"
+            android:textSize="15sp" android:textStyle="bold" style="@style/TealButton"/>
+
+        <View android:layout_width="match_parent" android:layout_height="1dp"
+            android:background="@color/divider" android:layout_marginVertical="28dp"/>
+
+        <TextView android:id="@+id/tvRegister" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="New here?  Create an account"
+            android:textColor="@color/text_secondary" android:textSize="14sp"
+            android:layout_gravity="center" android:clickable="true" android:focusable="true"/>
+    </LinearLayout>
+</ScrollView>
